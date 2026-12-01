@@ -7,7 +7,33 @@ _No routes found._
 <!-- sdlc:auto:end endpoints -->
 
 <!-- sdlc:auto:start drift -->
-_Code matches the designed API._
+**Designed but missing:**
+
+- DELETE /account
+- DELETE /notes/{id}
+- DELETE /notes/{id}/share
+- DELETE /notes/{id}/tags/{tag_id}
+- GET /account
+- GET /account/export
+- GET /auth/verify
+- GET /docs/help
+- GET /notes
+- GET /notes/search
+- GET /notes/{id}
+- GET /notes/{id}/export
+- GET /public/share/{token}
+- GET /tags
+- PATCH /notes/{id}
+- POST /auth/login
+- POST /auth/logout
+- POST /auth/password-reset/confirm
+- POST /auth/password-reset/request
+- POST /auth/register
+- POST /auth/verify/resend
+- POST /notes
+- POST /notes/{id}/share
+- POST /notes/{id}/tags
+- POST /tags
 <!-- sdlc:auto:end drift -->
 
 <!-- sdlc:auto:start source -->
